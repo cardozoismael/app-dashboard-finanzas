@@ -1,0 +1,39 @@
+body{
+    background-color: rgba(0, 0, 0, 0.925);
+}
+.conteiner-ingresos{
+    width: 65vw;
+    height: 65vh;
+    margin-left: 400px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin-top: 50px;
+}
+.titulo-ingresos{
+    text-align: center;
+    color: rgb(255, 253, 253);
+    margin: 0;
+    padding: 50px;
+}
+.conteiner-tabla{
+    background-color: aliceblue;
+}
+
+.tbl-seccion{
+    width: 300px;
+    height: 40px;
+    font-size: 24px;
+    text-align: center;
+    border: 3px solid black;
+    padding: 0;
+}
+.tbl-agregada{
+    width: 300px;
+    height: 40px;
+    text-align: center;
+    
+}
+.linea-total{
+    height: 50px;
+    font-size: 29px;
+}

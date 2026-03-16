@@ -1,0 +1,36 @@
+.registroIngresos{
+    width: 400px;
+    height: 100%;
+    background-color:white;
+    margin: auto;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 30px;
+}
+.registroGastos{
+    width: 400px;
+    height: 100%;
+    background-color: white;
+    margin: auto;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 30px;
+}
+.tituloTbl{
+    margin: 15px;
+}
+.tbl{
+    width: 90%;
+    margin: auto;
+
+}
+.tblSeccion{
+    color: white;
+    background-color: rgb(5, 5, 5);
+}
+.iMonto{
+    color: green;
+}
+.gMonto{
+    color: red;
+}

@@ -1,0 +1,17 @@
+.graficoLineal{
+    width: 900px;
+    height: 100%;
+    background-color: white;
+    margin: auto;
+}
+
+.graficoDistribucion{
+    width: 500px;
+    height: 100%;
+    background-color:white;
+    margin: auto;
+    justify-items: center;
+}
+.tituloGrfLineal{
+    text-align: center;
+}
